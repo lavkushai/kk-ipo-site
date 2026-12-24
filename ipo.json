@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-24T03:14:27+05:30",
+ "generated_at": "2026-12-24T06:01:42+05:30",
  "sources": {
   "investorgain": {
    "ok": true,
    "rows": 40,
-   "fetched_at": "2026-12-24T03:14:27+05:30"
+   "fetched_at": "2026-12-24T06:01:42+05:30"
   },
   "chittorgarh": {
    "ok": true,
    "rows": 364,
-   "fetched_at": "2026-12-24T03:14:27+05:30"
+   "fetched_at": "2026-12-24T06:01:42+05:30"
   },
   "ipowatch": {
    "ok": true,
    "rows": 0,
-   "fetched_at": "2026-12-24T03:14:27+05:30"
+   "fetched_at": "2026-12-24T06:01:42+05:30"
   },
   "backup": {
    "ok": true,
-   "rows": 4,
-   "fetched_at": "2026-12-24T03:14:27+05:30"
+   "rows": 2,
+   "fetched_at": "2026-12-24T06:01:42+05:30"
   }
  },
  "ipos": [
@@ -33,10 +33,10 @@
 {"ig_id":1893,"name":"Shriram Food Industry","segment":"Mainboard","gmp":0.0,"gmp_pct":0.0,"price":57.0,"lot":260,"issue_size_cr":150.43,"pe":14.81,"open":"2026-12-28","close":"2026-12-30","allotment":"2026-12-31","listing":"2027-01-04","gmp_updated":"23-Dec 23:31","ig_url":"https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/","ch_id":2613,"ch_url":"https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/","price_low":52.0,"price_high":57.0,"fresh_cr":120.79,"ofs_cr":29.64,"pricing":"Bookbuilding","venue":"BSE, NSE","lead_manager":"Choice Capital","status":"upcoming","id":"ig1893"},
 {"ig_id":2301,"name":"Utazzo Services","segment":"SME","exchange":"BSE SME","gmp":0.0,"gmp_pct":0.0,"price":63.0,"lot":2000,"issue_size_cr":16.61,"pe":11.43,"open":"2026-12-28","close":"2026-12-30","allotment":"2026-12-31","listing":"2027-01-04","gmp_updated":"23-Dec 23:37","ig_url":"https://www.investorgain.com/gmp/utazzo-services-ipo/2301/","ch_id":3147,"ch_url":"https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/","price_low":63.0,"price_high":63.0,"fresh_cr":16.61,"pricing":"Fixed Price","venue":"BSE SME","lead_manager":"Horizon Management","status":"upcoming","id":"ig2301"},
 {"ig_id":2040,"name":"Anjali Labtech","segment":"Mainboard","gmp":0.0,"gmp_pct":51.95,"subscription_x":108.72,"price":539.0,"lot":27,"issue_size_cr":1100.0,"pe":40.25,"rating":5,"anchor":true,"open":"2026-12-18","close":"2026-12-22","allotment":"2026-12-23","listing":"2026-12-28","gmp_updated":"23-Dec 23:37","ig_url":"https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/","ch_id":2786,"ch_url":"https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/","price_low":512.0,"price_high":539.0,"fresh_cr":925.0,"ofs_cr":175.0,"pricing":"Bookbuilding","venue":"BSE, NSE","lead_manager":"IIFL Capital","status":"closed","id":"ig2040"},
-{"ig_id":1634,"name":"Ecofuel Systems India","segment":"SME","exchange":"NSE SME","gmp":0.0,"gmp_pct":11.11,"subscription_x":3.89,"price":108.0,"lot":1200,"issue_size_cr":61.57,"pe":13.76,"rating":3,"open":"2026-12-21","close":"2026-12-23","allotment":"2026-12-24","listing":"2026-12-29","gmp_updated":"23-Dec 23:37","ig_url":"https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/","ch_id":2060,"ch_url":"https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/","price_low":102.0,"price_high":108.0,"fresh_cr":61.57,"pricing":"Bookbuilding","venue":"NSE SME","lead_manager":"Arihant Capital","gmp_alt":{"gmp":17.0,"pct":15.74,"source":"Backup site"},"iw_url":null,"status":"closed","id":"ig1634"},
+{"ig_id":1634,"name":"Ecofuel Systems India","segment":"SME","exchange":"NSE SME","gmp":0.0,"gmp_pct":11.11,"subscription_x":3.89,"price":108.0,"lot":1200,"issue_size_cr":61.57,"pe":13.76,"rating":3,"open":"2026-12-21","close":"2026-12-23","allotment":"2026-12-24","listing":"2026-12-29","gmp_updated":"23-Dec 23:37","ig_url":"https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/","ch_id":2060,"ch_url":"https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/","price_low":102.0,"price_high":108.0,"fresh_cr":61.57,"pricing":"Bookbuilding","venue":"NSE SME","lead_manager":"Arihant Capital","status":"closed","id":"ig1634"},
 {"ig_id":2350,"name":"Apar Advertisers","segment":"SME","exchange":"BSE SME","gmp":0.0,"gmp_pct":0.0,"subscription_x":10.08,"price":75.0,"lot":1600,"issue_size_cr":17.86,"pe":7.46,"anchor":true,"open":"2026-12-18","close":"2026-12-22","allotment":"2026-12-23","listing":"2026-12-28","gmp_updated":"23-Dec 23:37","ig_url":"https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/","ch_id":3196,"ch_url":"https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/","price_low":71.0,"price_high":75.0,"fresh_cr":17.86,"pricing":"Bookbuilding","venue":"BSE SME","lead_manager":"Pune E Stock Broking","status":"closed","id":"ig2350"},
 {"ig_id":2390,"name":"NDR InvIT Trust InvIT","segment":"Mainboard","gmp":0.0,"gmp_pct":0.0,"subscription_x":0.01,"price":145.0,"lot":103,"issue_size_cr":750.0,"anchor":true,"open":"2026-12-18","close":"2026-12-22","allotment":"2026-12-28","listing":"2026-12-31","gmp_updated":"23-Dec 23:29","ig_url":"https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/","ch_id":3236,"ch_url":"https://www.chittorgarh.com/ipo/ndr-invit-trust-invit/3236/","fresh_cr":450.0,"ofs_cr":300.0,"pricing":"Bookbuilding","venue":"BSE, NSE","lead_manager":"ICICI Securities","status":"closed","id":"ig2390"},
-{"ig_id":1629,"name":"Neptune Holidays","segment":"SME","exchange":"BSE SME","gmp":0.0,"gmp_pct":0.0,"subscription_x":1.12,"price":72.0,"lot":1600,"issue_size_cr":30.53,"pe":93.51,"open":"2026-12-21","close":"2026-12-23","allotment":"2026-12-24","listing":"2026-12-29","gmp_updated":"23-Dec 23:31","ig_url":"https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/","ch_id":2044,"ch_url":"https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/","price_low":68.0,"price_high":72.0,"fresh_cr":24.03,"ofs_cr":6.5,"pricing":"Bookbuilding","venue":"BSE SME","lead_manager":"Smart Horizon Capital","gmp_alt":{"gmp":0.0,"pct":0.0,"source":"Backup site"},"iw_url":null,"status":"closed","id":"ig1629"},
+{"ig_id":1629,"name":"Neptune Holidays","segment":"SME","exchange":"BSE SME","gmp":0.0,"gmp_pct":0.0,"subscription_x":1.12,"price":72.0,"lot":1600,"issue_size_cr":30.53,"pe":93.51,"open":"2026-12-21","close":"2026-12-23","allotment":"2026-12-24","listing":"2026-12-29","gmp_updated":"23-Dec 23:31","ig_url":"https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/","ch_id":2044,"ch_url":"https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/","price_low":68.0,"price_high":72.0,"fresh_cr":24.03,"ofs_cr":6.5,"pricing":"Bookbuilding","venue":"BSE SME","lead_manager":"Smart Horizon Capital","status":"closed","id":"ig1629"},
 {"ig_id":2381,"name":"Atomberg Technologies","segment":"Mainboard","gmp":0.0,"gmp_pct":38.98,"subscription_x":132.64,"price":127.0,"lot":118,"issue_size_cr":1329.36,"pe":-43.94,"rating":5,"anchor":true,"open":"2026-12-11","close":"2026-12-15","allotment":"2026-12-16","listing":"2026-12-18","gmp_updated":"18-Dec 9:37","listing_price":166.0,"listing_gain_pct":30.71,"ig_url":"https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/","ch_id":3227,"ch_url":"https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/","price_low":127.0,"price_high":127.0,"fresh_cr":425.0,"ofs_cr":904.36,"pricing":"Bookbuilding","venue":"BSE, NSE","lead_manager":"ICICI Securities","status":"listed","id":"ig2381"},
 {"ig_id":2343,"name":"Carlsberg India","segment":"Mainboard","gmp":0.0,"gmp_pct":30.35,"subscription_x":64.75,"price":425.0,"lot":35,"issue_size_cr":3672.8,"pe":45.8,"rating":5,"anchor":true,"open":"2026-12-17","close":"2026-12-21","allotment":"2026-12-22","listing":"2026-12-24","gmp_updated":"23-Dec 23:37","ig_url":"https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/","ch_id":3190,"ch_url":"https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/","price_low":404.0,"price_high":425.0,"ofs_cr":3672.8,"pricing":"Bookbuilding","venue":"BSE, NSE","lead_manager":"Kotak Mahindra Capital","status":"listed","id":"ig2343"},
 {"ig_id":1929,"name":"Lalbaba Engineering","segment":"Mainboard","gmp":0.0,"gmp_pct":27.01,"subscription_x":66.16,"price":422.0,"lot":35,"issue_size_cr":967.0,"pe":60.55,"rating":4,"anchor":true,"open":"2026-12-10","close":"2026-12-14","allotment":"2026-12-15","listing":"2026-12-17","gmp_updated":"17-Dec 9:37","listing_price":530.05,"listing_gain_pct":25.6,"ig_url":"https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/","ch_id":2660,"ch_url":"https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/","price_low":422.0,"price_high":422.0,"fresh_cr":680.0,"ofs_cr":287.0,"pricing":"Bookbuilding","venue":"BSE, NSE","lead_manager":"IIFL Capital","status":"listed","id":"ig1929"},
